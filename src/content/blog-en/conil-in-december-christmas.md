@@ -1,7 +1,8 @@
 ---
 title: "December in Conil: the long weekend, Christmas and a village without the rush"
-description: "What December in Conil looks like: the 5–8 December long weekend, the Plaza Santa Catalina market, the living nativity at La Chanca and the Kings arriving along La Fontanilla."
+description: "What to do in Conil in December: the long weekend, walks in the old town and along the coast, the food market and Christmas traditions."
 pubDate: "2026-11-02"
+updatedDate: "2026-11-28"
 tags: ["events", "families", "gastronomy", "tips"]
 translations:
   es: "diciembre-en-conil-navidad-y-puente"
@@ -10,20 +11,7 @@ translations:
 
 In December Conil goes back to being a village. The seafront belongs to whoever is walking the dog, there is room at the bar and you park near home without circling the block. If you are coming for beach weather, fair warning: the water is cold. If you are coming for the real Conil, you picked the right month.
 
-## The calendar at a glance
-
-This is what repeats every December. The exact dates change, and this year's programme comes out at the end of November.
-
-| When | What |
-|---|---|
-| End of November | Christmas lights switched on and the first zambombas |
-| 5–8 December | December long weekend: market, nativity scene and the House of the Three Kings at Plaza Santa Catalina |
-| Mid-December | Living nativity at La Chanca and Father Christmas parade through the centre |
-| 20 December | Father Christmas tours El Colorado |
-| 24 and 31 December | Christmas Eve and New Year's Eve at Plaza de España |
-| 30 December | Children's new year's eve |
-| 2 January | Royal Postman parade |
-| 5 January | The Three Kings arrive along La Fontanilla beach, then the great parade |
+See the [2026–27 Conil Christmas programme](/en/blog/navidad-conil-2026/) for the Christmas lights, flamenco carols, Father Christmas parades and the arrival of the Three Kings.
 
 ## The long weekend: 5 to 8
 
@@ -31,25 +19,11 @@ In 2026 it runs from Saturday 5 to Tuesday 8. Those are the four liveliest days 
 
 Two tips if you come then: book a table in advance, and park at the Recinto Ferial or around the Mercado de Abastos, which is almost always free outside high season. You do not need a car in the centre — the [three-day itinerary without a car](/en/blog/conil-3-days-no-car/) is built for exactly that.
 
-## The square is the centre of everything
+## December traditions
 
-Plaza Santa Catalina holds most of Christmas: the Christmas market, the municipal nativity scene and the House of the Three Kings, which open around the long weekend and stay open past King's Day.
+Leave time for a zambomba, a walk past the decorated shop windows and a visit to the nativity scene. On 5 January it is worth getting up early to see the Three Kings arrive at La Fontanilla beach.
 
-Around the square there are zambombas almost every weekend — the ones run by the brotherhoods and local associations, with pestiñá pastries and hot chocolate included — plus a charity chocolate tasting organised by the town's cooks for the toy campaign.
-
-The living nativity is the one children love most: in recent years it has been set up at the Centro Cultural La Chanca over one December weekend, with animals, artisans and scenes spread across the building.
-
-## Father Christmas, chimes and the Kings
-
-Father Christmas shows up twice: a parade through the centre in mid-December and another through the El Colorado district a few days later. For the little ones there is the children's new year's eve on 30 December, with chimes and fake snow.
-
-On 2 January the Royal Postman comes to the square to collect the letters. And 5 January is the big day: in the morning the Three Kings arrive **along La Fontanilla beach** and the procession walks up into the centre; in the afternoon the great parade crosses the streets and ends at Santa Catalina.
-
-## Where to check the programme
-
-Each year's full programme is published at the end of November on the [Conil council website](https://www.conildelafrontera.es/navidad) and announced day by day on its Instagram, [@ayto_conil](https://www.instagram.com/ayto_conil/). The Fiestas department, which organises almost all of it, also posts on its [Facebook page](https://www.facebook.com/delegaciondefiestas.deconil/).
-
-Two practical warnings: the council has no official TikTok account, and the tourism portal's events calendar is not always up to date. If you are coming for a specific event, confirm it on the council website or Instagram before planning the trip.
+For last-minute updates, check [Conil Town Council](https://www.conildelafrontera.es/navidad) and the [Fiestas department](https://www.facebook.com/delegaciondefiestas.deconil/).
 
 ## What people eat in December
 
