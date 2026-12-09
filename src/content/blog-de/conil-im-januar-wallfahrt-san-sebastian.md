@@ -14,7 +14,7 @@ Am 6. Januar wacht Conil anders auf. Am Tag davor füllt sich das Dorf, um die A
 
 San Sebastián ist der Schutzpatron von Conil. Die Wallfahrt, die ihn in die Pinienwälder von El Colorado bringt, gibt es seit dem 16. Jahrhundert, und sie versammelt mehr als **20.000 Menschen** zu einem Tag auf dem Land.
 
-Das Datum wechselt jedes Jahr: Sie findet **am Sonntag statt, der dem 20. Januar am nächsten liegt**. 2026 war das Sonntag, der 18. Januar. 2027 fällt der 20. Januar auf einen Mittwoch, die Wallfahrt wird also auf einen der Sonntage davor oder danach fallen. Die Gemeinde bestätigt es mit Plakat und Programm, die im Dezember oder in den ersten Januarwochen erscheinen.
+Das Datum wechselt jedes Jahr: Sie findet **am Sonntag statt, der dem 20. Januar am nächsten liegt**. 2026 war das Sonntag, der 18. Januar. 2027 fällt der 20. Januar auf einen Mittwoch, der nächste Sonntag ist also der 17. Januar. Die Gemeinde bestätigt es mit Plakat und Programm, die im Dezember oder in den ersten Januarwochen erscheinen.
 
 ## Der Tag, Stunde für Stunde
 

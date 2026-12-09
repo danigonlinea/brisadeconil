@@ -11,11 +11,12 @@ Asserts, for every generated page:
   * a <link rel="canonical"> is present
   * every JSON-LD block parses as JSON
   * every site-absolute internal link resolves to a generated file
+  * local fragments point to IDs on the destination page
   * every hreflang alternate resolves to a generated file
 
 Asserts, for every blog post source file (src/content/blog{,-en,-de}/):
-  * every translations.<locale> slug exists as a real file in that
-    locale's collection
+  * every other locale has a declared translation whose slug exists in
+    that locale's collection
   * the relation is reciprocal (the sibling points back)
 
 Exits non-zero and prints a report when anything fails, so it can gate CI.
@@ -29,6 +30,8 @@ import json
 import os
 import re
 import sys
+from html.parser import HTMLParser
+from urllib.parse import unquote, urlsplit
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "dist"
 
@@ -52,8 +55,23 @@ BLOG_SOURCE_DIRS = {
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def resolves(out: str, link: str) -> bool:
-    """A site-absolute link resolves if it maps to a built file."""
+class PageAnchors(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = set()
+        self.fragment_links = set()
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if attributes.get("id"):
+            self.ids.add(attributes["id"])
+        href = attributes.get("href") or ""
+        if tag == "a" and "#" in href and href.startswith(("/", "#")) and not href.startswith("//"):
+            self.fragment_links.add(href)
+
+
+def built_file(out: str, link: str):
+    """Return a generated file for a site-absolute link."""
     clean = link.split("#")[0].split("?")[0]
     if not clean or clean == "/":
         clean = "/index.html"
@@ -61,13 +79,13 @@ def resolves(out: str, link: str) -> bool:
         os.path.join(out, clean.lstrip("/")),
         os.path.join(out, clean.strip("/"), "index.html"),
     ]
-    return any(os.path.exists(c) for c in candidates)
+    return next((candidate for candidate in candidates if os.path.isfile(candidate)), None)
 
 
 def resolves_url(out: str, url: str) -> bool:
     """An absolute (https://host/path/) URL resolves if its path maps to a built file."""
     path = re.sub(r"^[a-zA-Z][a-zA-Z0-9+.-]*://[^/]*", "", url)
-    return resolves(out, path if path.startswith("/") else "/" + path)
+    return built_file(out, path if path.startswith("/") else "/" + path) is not None
 
 
 def read_translations(md_path: str) -> dict:
@@ -85,9 +103,7 @@ def read_translations(md_path: str) -> dict:
 def audit_post_translations() -> "list[tuple[str, str]]":
     """Check existence + reciprocity of blog `translations` links.
 
-    Returns a list of (file, problem) failures. A missing counterpart is
-    only a failure when a post *declares* it: posts without a sibling in
-    another language simply omit that key from their block.
+    Returns a list of (file, problem) failures.
     """
     failures = []
     declared: dict = {}  # (locale, slug) -> translations dict
@@ -98,6 +114,8 @@ def audit_post_translations() -> "list[tuple[str, str]]":
             declared[(locale, slug)] = read_translations(post)
 
     for (locale, slug), translations in sorted(declared.items()):
+        for missing in sorted(BLOG_SOURCE_DIRS.keys() - {locale} - translations.keys()):
+            failures.append((f"{locale}/{slug}", f"missing translations.{missing}"))
         for target_locale, target_slug in sorted(translations.items()):
             if target_locale not in BLOG_SOURCE_DIRS:
                 failures.append(
@@ -131,9 +149,18 @@ def main() -> int:
         print(f"no pages found under {OUT}/ — did the build run?")
         return 1
 
+    pages_by_path = {page: open(page, encoding="utf-8").read() for page in pages}
+    not_found = os.path.join(OUT, "404.html")
+    if os.path.isfile(not_found):
+        pages_by_path[not_found] = open(not_found, encoding="utf-8").read()
+
+    anchors = {}
+    for page, html in pages_by_path.items():
+        anchors[page] = PageAnchors()
+        anchors[page].feed(html)
+
     failures = []
-    for page in pages:
-        html = open(page, encoding="utf-8").read()
+    for page, html in pages_by_path.items():
 
         headings = H1.findall(html)
         if len(headings) != 1:
@@ -149,11 +176,14 @@ def main() -> int:
                 failures.append((page, f"invalid JSON-LD: {exc}"))
 
         for link in sorted({m for m in HREF.findall(html)}):
-            # Fragment-only anchors ("/en/#contacto") point at a page plus an
-            # in-page target; strip the fragment before checking existence or
-            # every anchor reads as a broken link.
-            if not resolves(OUT, link):
+            if not link.startswith("//") and not built_file(OUT, link):
                 failures.append((page, f"broken internal link: {link}"))
+
+        for link in sorted(anchors[page].fragment_links):
+            url = urlsplit(link)
+            destination = built_file(OUT, url.path) if url.path else page
+            if url.fragment and destination in anchors and unquote(url.fragment) not in anchors[destination].ids:
+                failures.append((page, f"missing fragment target: {link}"))
 
         for tag in LINK_TAG.findall(html):
             if 'rel="alternate"' not in tag or "hreflang=" not in tag:
@@ -172,7 +202,7 @@ def main() -> int:
     for source, problem in audit_post_translations():
         failures.append((f"source:{source}", problem))
 
-    print(f"pages audited: {len(pages)}")
+    print(f"pages audited: {len(pages_by_path)}")
     if failures:
         print(f"problems: {len(failures)}")
         for page, problem in failures:

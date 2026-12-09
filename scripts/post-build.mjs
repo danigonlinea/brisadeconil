@@ -1,7 +1,7 @@
 /**
  * post-build.mjs
  *
- * Post-build script to copy sitemap-index.xml to sitemap.xml for Google Search Console compatibility.
+ * Preserve the Search Console sitemap URL and remove the dormant API route from the static output.
  * 
  * @astrojs/sitemap always generates sitemap-index.xml as the main file, but Google Search Console
  * expects sitemap.xml at the root URL. This script copies the generated index file to maintain
@@ -32,6 +32,9 @@ async function main() {
     }
     process.exit(1);
   }
+
+  // Astro prerenders the POST-only route as a 404 document.
+  await fs.rm(path.join(DIST_DIR, "api", "contact"), { force: true });
 }
 
 main().catch((err) => {

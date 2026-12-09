@@ -15,7 +15,7 @@ interface Props {
   targets?: Partial<Record<Locale, string>>;
   /** aria-label of the <summary> trigger (per-locale copy). */
   triggerAria: string;
-  /** aria-label of the dropdown listbox (per-locale copy). */
+  /** aria-label of the language links (per-locale copy). */
   listAria: string;
 }
 
@@ -26,7 +26,7 @@ const hrefFor = (target: Locale): string =>
 ---
 
 <details class="lang-switcher">
-  <summary class="lang-switcher__trigger" aria-haspopup="listbox" aria-label={triggerAria}>
+  <summary class="lang-switcher__trigger" aria-label={triggerAria}>
     <span class="lang-switcher__label" aria-hidden="true">
       {locale.toUpperCase()}
     </span>
@@ -34,7 +34,7 @@ const hrefFor = (target: Locale): string =>
       <polyline points="6 9 12 15 18 9" />
     </svg>
   </summary>
-  <ul class="lang-switcher__dropdown" role="listbox" aria-label={listAria}>
+  <ul class="lang-switcher__dropdown" role="list" aria-label={listAria}>
     <li>
       <a href={hrefFor('es')} class={`lang-switcher__option${locale === 'es' ? ' lang-switcher__option--active' : ''}`} aria-current={locale === 'es' ? 'true' : undefined}>
         <span aria-hidden="true">🇪🇸</span>

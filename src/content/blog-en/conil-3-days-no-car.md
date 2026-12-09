@@ -26,7 +26,7 @@ From there, old quarter without a map: **whitewashed alleys, geraniums, courtyar
 
 ## Day 2 — Serious beach: the coves of Roche
 
-**Morning.** Today's the short excursion: the **coves of Roche**, north (fifteen minutes by car; there's a bus in season). Bring water, a hat and shoes for the descent: they're cliff paths, with their slope, but the prize is fine sand, clear water and silence.
+**Morning.** Today's the short excursion: the **coves of Roche**, north of Conil. In season, you can take the bus. If it is not running, follow [the cliff trail](/en/blog/hiking-roche-cliffs/) on foot or head to La Fontanilla for a shorter walk. Bring water, a hat and shoes for the descent: they're cliff paths, with their slope, but the prize is fine sand, clear water and silence.
 
 My favorites: **Camarón and Puntalejos** for being accessible, **Cala Lee** if you want the feeling of discovery. Go down with the falling tide: when the tide comes in they lose much of their sand.
 

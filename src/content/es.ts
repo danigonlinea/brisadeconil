@@ -242,7 +242,7 @@ export const rules = {
     },
     {
       icon: "cigarette-off",
-      text: "No se permite fumar en el apartamento.",
+      text: "No se permite fumar en el apartamento ni en la terraza.",
     },
     {
       icon: "volume-x",
@@ -266,7 +266,7 @@ export const contact = {
     checkout: { label: "Fecha de salida", placeholder: "" },
     message: {
       label: "Mensaje (opcional)",
-      placeholder: "¿Tienes alguna pregunta o petición especial?",
+      placeholder: "Si consultas disponibilidad, indica cuántas personas sois.",
     },
   },
   submit: "Enviar consulta",
@@ -417,13 +417,8 @@ export const faq = {
       pending: false,
     },
     {
-      q: "¿Hay parking cerca del Mercado de Abastos?",
-      a: "Sí. El Mercado de Abastos tiene zona de aparcamiento municipal justo enfrente del apartamento. También hay parkings privados en los alrededores y el Recinto Ferial (gratuito y amplio) en temporada alta.",
-      pending: false,
-    },
-    {
-      q: "¿Cómo llegar a la playa de Roche?",
-      a: "A pie desde el apartamento, caminando hacia el norte por el paseo marítimo, tardas unos 20 minutos. También puedes ir en coche (5 minutos) y aparcar en la zona de Roche.",
+      q: "¿Cómo llegar a las calas de Roche?",
+      a: "Para ir a las calas de Roche a pie, sigue la costa hacia el norte hasta Fuente del Gallo y continúa por el sendero de los acantilados. Si vas en coche, comprueba los accesos y el aparcamiento de la cala que quieras visitar.",
       pending: false,
     },
   ],

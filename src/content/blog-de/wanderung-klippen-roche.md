@@ -1,6 +1,6 @@
 ---
 title: "Wanderung an den Klippen von Roche: Route, Aussichtspunkt und beste Zeit"
-description: "Die Küstenroute an den Klippen von Roche ab Conil: der Aussichtspunkt mit der besten Aussicht, was du sehen wann, wie lange es dauert und die beste Tageszeit."
+description: "Die Küstenroute an den Klippen von Roche ab Conil: der Aussichtspunkt mit der besten Aussicht, was du dort siehst, wie lange es dauert und die beste Tageszeit."
 pubDate: "2026-08-06"
 tags: ["wandern", "natur", "tipps", "aussichtspunkt"]
 translations:
@@ -24,7 +24,7 @@ Geh von der Altstadt nach Norden und folge der Küstenlinie: Fuente del Gallo, u
 
 Zeitlich: mit Stopps zum Schauen (und du wirst oft anhalten), rechne **anderhalb Stunden bis zum Buchtenbereich** von der Altstadt, und genauso lang zurück. Es ist meist flach: was ermüdet ist nicht die Steigung, es ist die Sonne.
 
-Du kannst es auf zwei Arten verkürzen: fahre in die Roche-Gegegend und geh nur den Klippenabschnitt, oder mach die Hälfte und komm zurück. Es gibt keine Pflicht, einen bestimmten Ort zu erreichen — die Landschaft ist auf halbem Weg genauso gut.
+Du kannst es auf zwei Arten verkürzen: Fahr in die Gegend um Roche und geh nur den Klippenabschnitt, oder mach die Hälfte und komm zurück. Es gibt keine Pflicht, einen bestimmten Ort zu erreichen — die Landschaft ist auf halbem Weg genauso gut.
 
 ## Die beste Zeit (das ist wirklich wichtig)
 
@@ -42,6 +42,6 @@ Wenn du den Nachmittag wählst, plane die Rückkehr mit Licht: auf der Klippe wi
 
 ## Die Kurzfassung für die Faulen
 
-Wenn die ganze Wanderung zu viel scheint: fahre oder nimm den Bus in die Roche-Gegegend, geh nur den Klippenabschnitt (vierzig Minuten, flach), und ende mit einem Bad in **Cala Lee**. Dieselbe Klippe, dieselben Buchten, halber Aufwand.
+Wenn die ganze Wanderung zu viel scheint: fahre oder nimm den Bus in die Gegend um Roche, geh nur den Klippenabschnitt (vierzig Minuten, flach), und ende mit einem Bad in **Cala Lee**. Dieselbe Klippe, dieselben Buchten, halber Aufwand.
 
 [Mehr über die Buchten und Strände hier](/de/blog/straende-von-conil/) — und wenn du das volle Conil-Erlebnis ohne Auto willst, [enthält das 3-Tage-Programm](/de/blog/conil-3-tage-ohne-auto/) diese Wanderung am dritten Tag.

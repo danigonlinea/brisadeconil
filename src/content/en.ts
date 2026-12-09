@@ -59,7 +59,7 @@ export const apartment = {
   specs: [
     { icon: 'users',    label: 'Capacity',       value: '3 guests' },
     { icon: 'bed',      label: 'Bedroom',        value: '1 bedroom + sofa bed' },
-    { icon: 'bath',     label: 'Bathroom',       value: 'Walk-in shower' },
+    { icon: 'bath',     label: 'Bathroom',       value: 'Walk-in shower and bidet' },
     { icon: 'layout',   label: 'Layout',         value: 'Open-plan living & kitchen' },
     { icon: 'door',     label: 'Access',         value: 'First floor, accessed by stairs' },
     { icon: 'sun',      label: 'Nearby services', value: 'Supermarket, pharmacy and banks nearby' },
@@ -192,7 +192,7 @@ export const rules = {
     { icon: 'trash',         text: 'Take the bins out before you leave.' },
     { icon: 'clock',         text: 'Check-in is from 16:00 and check-out is between 11:30 and 12:00.' },
     { icon: 'paw',           text: 'Pets are not allowed in the apartment.' },
-    { icon: 'cigarette-off', text: 'Smoking is not allowed in the apartment.' },
+    { icon: 'cigarette-off', text: 'Smoking is not allowed in the apartment or on the terrace.' },
     { icon: 'volume-x',      text: "Please respect neighbours' rest, especially at night." },
   ],
 };
@@ -211,7 +211,7 @@ export const contact = {
     email:   { label: 'Contact email',     placeholder: 'anna@example.com' },
     checkin: { label: 'Check-in date',     placeholder: '' },
     checkout:{ label: 'Check-out date',    placeholder: '' },
-    message: { label: 'Message (optional)',placeholder: 'Any questions or special requests?' },
+    message: { label: 'Message (optional)',placeholder: 'If you are checking availability, tell us how many people are coming.' },
   },
   submit: 'Send enquiry',
   sending: 'Sending…',
@@ -262,15 +262,14 @@ export const faq = {
     { q: 'Do I have to pay a tourist tax?', a: 'No. Conil de la Frontera does not charge guests a tourist tax.', pending: false },
     { q: 'Can I pay by card?', a: 'Yes. We accept credit card payment and bank transfer.', pending: false },
     { q: 'Does it have a washing machine and dryer?', a: "There is a washing machine built into the kitchen. There is no dryer, but the terrace has a clothes line and Conil's climate dries laundry in a few hours.", pending: false },
-    { q: 'Is there parking near the Mercado de Abastos?', a: 'Yes. The Mercado de Abastos has municipal parking right opposite the apartment. There are also private car parks nearby and the Recinto Ferial (free and spacious) in high season.', pending: false },
-    { q: 'How do I get to Roche beach?', a: "On foot from the apartment, walking north along the seafront promenade, it takes about 20 minutes. You can also drive (5 minutes) and park in the Roche area.", pending: false },
+    { q: 'How do I get to the Roche coves?', a: "To reach the Roche coves on foot, follow the coast north to Fuente del Gallo, then continue along the cliff path. If driving, check the access and parking for the cove you plan to visit.", pending: false },
   ],
 };
 
 export const cookies = {
   ariaLabel: 'Cookie notice',
   text: 'We use cookies to improve your experience and understand how the site is used.',
-  policy: 'More information',
+  policy: 'More information (ES)',
   reject: 'Essential only',
   accept: 'Accept',
 };
@@ -303,9 +302,9 @@ export const footer = {
   responseNote: 'We usually reply the same day.',
   address: 'C/ Rosa de los Vientos\nConil de la Frontera, Cádiz',
   legalNote: '© 2026 Brisa de Conil. All rights reserved.',
-  legalLabel: 'Legal notice',
-  privacyLabel: 'Privacy policy',
-  cookiesLabel: 'Cookies policy',
+  legalLabel: 'Legal notice (ES)',
+  privacyLabel: 'Privacy policy (ES)',
+  cookiesLabel: 'Cookies policy (ES)',
   navTitle: 'Sections',
   contactTitle: 'Contact',
   backToStartAria: 'Brisa de Conil — back to start',

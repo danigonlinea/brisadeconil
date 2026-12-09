@@ -14,7 +14,7 @@ On 6 January Conil wakes up differently. The day before, the village fills up to
 
 San Sebastián is the patron saint of Conil. The pilgrimage that carries him to the El Colorado pine woods has been held since the 16th century and brings together more than **20,000 people** for a day in the countryside.
 
-The date moves every year: it falls on **the Sunday closest to 20 January**. In 2026 it was Sunday 18 January. In 2027, 20 January is a Wednesday, so the pilgrimage will land on one of the Sundays around it. The council confirms it with the poster and the programme, which come out in December or in the first weeks of January.
+The date moves every year: it falls on **the Sunday closest to 20 January**. In 2026 it was Sunday 18 January. In 2027, 20 January is a Wednesday, so the closest Sunday is 17 January. The council confirms it with the poster and the programme, which come out in December or in the first weeks of January.
 
 ## The day, hour by hour
 

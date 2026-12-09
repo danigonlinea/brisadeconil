@@ -14,7 +14,7 @@ El 6 de enero Conil amanece distinto. El día anterior el pueblo se ha llenado d
 
 San Sebastián es el patrón de Conil. La romería que lo lleva al pinar de El Colorado se celebra desde el siglo XVI y reúne a más de **20.000 personas** en una jornada de campo.
 
-La fecha cambia cada año: se hace **el domingo más cercano al 20 de enero**. En 2026 fue el domingo 18. En 2027 el 20 de enero cae en miércoles, así que la romería caerá en uno de los domingos de alrededor. El Ayuntamiento lo confirma con el cartel y el programa, que se presentan en diciembre o en las primeras semanas de enero.
+La fecha cambia cada año: se hace **el domingo más cercano al 20 de enero**. En 2026 fue el domingo 18. En 2027 el 20 de enero cae en miércoles, así que el domingo más cercano es el 17 de enero. El Ayuntamiento lo confirma con el cartel y el programa, que se presentan en diciembre o en las primeras semanas de enero.
 
 ## El día, hora a hora
 

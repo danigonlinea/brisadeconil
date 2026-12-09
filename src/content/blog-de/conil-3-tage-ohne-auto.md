@@ -26,7 +26,7 @@ Von dort aus Altstadt ohne Kasse: **geweißte Gassen, Geranien, Innenhöfe**. Be
 
 ## Tag 2 — Ernster Strand: die Buchten von Roche
 
-**Vormittag.** Heute ist der kurze Ausflug dran: die **Buchten von Roche**, nach Norden (fünfzeiten Minuten mit dem Auto; in Saison gibt es Bus). Nimm Wasser, einen Hut und Schuhe für den Abstieg mit: es sind Steilküstenpfade, mit ihrem Gefälle, aber der Lohn ist feiner Sand, klares Wasser und Stille.
+**Vormittag.** Heute ist der kurze Ausflug dran: die **Buchten von Roche**nördlich von Conil. In der Saison fährt ein Bus. Wenn keiner fährt, kannst du [dem Klippenpfad](/de/blog/wanderung-klippen-roche/) folgen oder für einen kürzeren Spaziergang nach La Fontanilla gehen. Nimm Wasser, einen Hut und Schuhe für den Abstieg mit: es sind Steilküstenpfade, mit ihrem Gefälle, aber der Lohn ist feiner Sand, klares Wasser und Stille.
 
 Meine Favoriten: **Camarón und Puntalejos** weil zugänglich, **Cala Lee** wenn du das Gefühl der Entdeckung willst. Geh bei fallendem Wasser hinauf: bei Flut verlieren sie viel Sand.
 

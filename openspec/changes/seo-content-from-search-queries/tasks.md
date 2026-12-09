@@ -7,20 +7,20 @@
 - [ ] Title: "Perros en las playas de Conil: guía completa 2026"
 - [ ] Cover: which beaches allow dogs, season rules, leash requirements
 - [ ] Include walking distance from apartment to each beach
-- [ ] End with CTA: "¿Viajas con tu perro? Consulta disponibilidad"
+- [x] End with the standard availability CTA. The guide explains the no-pets policy.
 - [ ] Add internal link to contact section
 
 ### Dog-friendly beaches (EN)
 - [ ] Create `src/content/blog-en/dog-friendly-beaches-conil.md`
 - [ ] Title: "Dog-Friendly Beaches in Conil: Complete Guide 2026"
 - [ ] Same structure as ES, natural English
-- [ ] End with CTA: "Traveling with your dog? Check availability"
+- [x] End with the standard availability CTA. The guide explains the no-pets policy.
 
 ### Dog-friendly beaches (DE)
 - [ ] Create `src/content/blog-de/hundefreundliche-straende-conil.md`
-- [ ] Title: "Hundefreundliche Strände in Conil: Komplette Guide 2026"
+- [x] Title: "Hundefreundliche Strände in Conil: Der komplette Guide 2026"
 - [ ] Same structure as ES, natural German
-- [ ] End with CTA: "Reist du mit deinem Hund? Verfügbarkeit prüfen"
+- [x] End with the standard availability CTA. The guide explains the no-pets policy.
 
 ## Expand existing posts
 
@@ -52,19 +52,19 @@
 ## FAQ additions
 
 ### ES
-- [ ] Add: "¿Se admiten perros en el apartamento?" → "Sí, consultar condiciones"
-- [ ] Add: "¿Hay parking cerca del mercado?" → Info about nearby parking
-- [ ] Add: "¿Cómo llegar a la playa de Roche?" → Walking directions
+- [x] Keep the existing pets answer: "No se admiten mascotas"
+- [x] Cover market parking in the existing parking answer
+- [x] Add walking directions to the Roche coves
 
 ### EN
-- [ ] Add: "Are dogs allowed in the apartment?" → "Yes, ask for conditions"
-- [ ] Add: "Is there parking near the market?" → Info about nearby parking
-- [ ] Add: "How to get to Roche beach?" → Walking directions
+- [x] Keep the existing pets answer: "Pets are not allowed"
+- [x] Cover market parking in the existing parking answer
+- [x] Add walking directions to the Roche coves
 
 ### DE
-- [ ] Add: "Sind Hunde in der Wohnung erlaubt?" → "Ja, Bedingungen erfragen"
-- [ ] Add: "Gibt es Parkplätze in der Nähe des Marktes?" → Info about nearby parking
-- [ ] Add: "Wie kommt man zum Roche-Strand?" → Walking directions
+- [x] Keep the existing pets answer: "Haustiere sind nicht erlaubt"
+- [x] Cover market parking in the existing parking answer
+- [x] Add walking directions to the Roche coves
 
 ## Verify
 - [ ] `npm run build` passes
@@ -72,4 +72,4 @@
 - [ ] `npm run preview` → all new posts render correctly
 - [ ] Internal links work (blog → contact/apartment)
 - [ ] FAQ shows new items in all 3 locales
-- [ ] No duplicate questions in FAQ
+- [x] No duplicate questions in FAQ

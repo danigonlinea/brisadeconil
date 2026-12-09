@@ -65,7 +65,7 @@ export const apartment = {
       label: "Schlafzimmer",
       value: "1 Schlafzimmer + Schlafsofa",
     },
-    { icon: "bath", label: "Badezimmer", value: "Dusche" },
+    { icon: "bath", label: "Badezimmer", value: "Dusche und Bidet" },
     { icon: "layout", label: "Aufteilung", value: "Offene Wohnküche" },
     { icon: "door", label: "Zugang", value: "Erster Stock, erreichbar über eine Treppe" },
     {
@@ -237,7 +237,7 @@ export const rules = {
     },
     {
       icon: "cigarette-off",
-      text: "Rauchen ist in der Wohnung nicht erlaubt.",
+      text: "Rauchen ist in der Wohnung und auf der Terrasse nicht erlaubt.",
     },
     { icon: "volume-x", text: "Bitte respektiere die Nachtruhe der Nachbarn." },
   ],
@@ -259,7 +259,7 @@ export const contact = {
     checkout: { label: "Abreisedatum", placeholder: "" },
     message: {
       label: "Nachricht (optional)",
-      placeholder: "Hast du Fragen oder besondere Wünsche?",
+      placeholder: "Wenn du nach freien Terminen fragst, gib bitte die Anzahl der Gäste an.",
     },
   },
   submit: "Anfrage senden",
@@ -408,13 +408,8 @@ export const faq = {
       pending: false,
     },
     {
-      q: "Gibt es Parkplätze am Mercado de Abastos?",
-      a: "Ja. Die Markthalle hat direkt gegenüber der Wohnung einen kommunalen Parkplatz. Es gibt auch private Parkplätze in der Umgebung und in der Hochsaison das Recinto Ferial (kostenlos und geräumig).",
-      pending: false,
-    },
-    {
-      q: "Wie kommt man zum Strand von Roche?",
-      a: "Zu Fuß vom Apartment aus, nordwärts entlang der Strandpromenade, dauert es etwa 20 Minuten. Du kannst auch mit dem Auto fahren (5 Minuten) und in der Roche-Gegegend parken.",
+      q: "Wie kommt man zu den Buchten von Roche?",
+      a: "Zu den Buchten von Roche folgst du der Küste nach Norden bis Fuente del Gallo und gehst dann auf dem Klippenpfad weiter. Wenn du mit dem Auto fährst, informiere dich über die Zufahrt und die Parkmöglichkeiten an der Bucht deiner Wahl.",
       pending: false,
     },
   ],
@@ -423,7 +418,7 @@ export const faq = {
 export const cookies = {
   ariaLabel: "Cookie-Hinweis",
   text: "Wir verwenden Cookies, um dein Erlebnis zu verbessern und zu verstehen, wie die Website genutzt wird.",
-  policy: "Mehr erfahren",
+  policy: "Mehr erfahren (ES)",
   reject: "Nur das Nötigste",
   accept: "Akzeptieren",
 };
@@ -456,9 +451,9 @@ export const footer = {
   responseNote: "Wir antworten meist noch am selben Tag.",
   address: "C/ Rosa de los Vientos\nConil de la Frontera, Cádiz",
   legalNote: "© 2026 Brisa de Conil. Alle Rechte vorbehalten.",
-  legalLabel: "Impressum",
-  privacyLabel: "Datenschutz",
-  cookiesLabel: "Cookie-Richtlinie",
+  legalLabel: "Impressum (ES)",
+  privacyLabel: "Datenschutz (ES)",
+  cookiesLabel: "Cookie-Richtlinie (ES)",
   navTitle: "Bereiche",
   contactTitle: "Kontakt",
   backToStartAria: "Brisa de Conil — zurück zum Start",

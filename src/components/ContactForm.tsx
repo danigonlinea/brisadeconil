@@ -183,6 +183,14 @@ export default function ContactForm({ contact }: ContactFormProps) {
       return;
     }
 
+    for (const name of ["checkin", "checkout"]) {
+      const field = e.currentTarget.elements.namedItem(name);
+      if (field instanceof HTMLInputElement && !field.reportValidity()) {
+        trackEvent("form_submit_error", { form: "contact", reason: "validation" });
+        return;
+      }
+    }
+
     trackEvent("form_submit", { form: "contact" });
     setState("sending");
 
@@ -419,7 +427,7 @@ export default function ContactForm({ contact }: ContactFormProps) {
             name="checkout"
             value={form.checkout}
             onChange={handleChange}
-            min={form.checkin || todayMin || undefined}
+            min={form.checkin ? addDaysToDate(form.checkin, 1) : todayMin || undefined}
             aria-invalid={!!errors.checkout}
             aria-describedby={
               errors.checkout ? `${id}-checkout-error` : undefined
@@ -504,7 +512,7 @@ export default function ContactForm({ contact }: ContactFormProps) {
         <button
           className="btn btn--primary btn--lg contact-submit"
           type="submit"
-          disabled={state === "sending"}
+          disabled={!todayMin || state === "sending"}
           aria-busy={state === "sending"}
         >
           {state === "sending" ? (

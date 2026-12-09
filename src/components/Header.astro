@@ -23,9 +23,11 @@ interface Props {
    * nav, which would be invisible until the user scrolls.
    */
   solid?: boolean;
+  /** Keep section navigation on this page when it renders the homepage sections. */
+  localSections?: boolean;
 }
 
-const { nav, locale, switchTargets, solid = false } = Astro.props;
+const { nav, locale, switchTargets, solid = false, localSections = false } = Astro.props;
 
 const targets: Record<Locale, string> = {
   es: switchTargets?.es ?? homePath('es'),
@@ -33,22 +35,20 @@ const targets: Record<Locale, string> = {
   de: switchTargets?.de ?? homePath('de'),
 };
 
-const base = import.meta.env.BASE_URL ?? '/';
-/**
- * Prefix site-absolute hrefs ("/blog/") with the configured base; anchors and
- * external URLs stay untouched. Locale-aware: on /en/ and /de/ a route like
- * "/blog/" resolves to that locale's own page ("/en/blog/").
- */
-function withBase(href: string): string {
+const base = (import.meta.env.BASE_URL ?? '/').replace(/\/$/, '');
+const homeHref = `${base}${homePath(locale)}`;
+
+function navHref(href: string): string {
+  if (href.startsWith('#')) return localSections ? href : `${homeHref}${href}`;
   if (!href.startsWith('/') || href.startsWith('//')) return href;
-  return `${base.replace(/\/$/, '')}${routePrefix(locale)}${href}`;
+  return `${base}${routePrefix(locale)}${href}`;
 }
 ---
 
 <header class:list={['site-header', solid && 'scrolled']} id="site-header" role="banner" data-solid={solid ? 'true' : undefined}>
   <div class="header-inner container">
     <!-- Brand icon only -->
-    <a href="#" class="header-brand" aria-label={nav.homeAria}>
+    <a href={homeHref} class="header-brand" aria-label={nav.homeAria}>
       <span class="header-brand-icon" aria-hidden="true">
         <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
           <path d="M4 18 C8 14, 12 10, 14 14 C16 18, 20 22, 24 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/>
@@ -62,7 +62,7 @@ function withBase(href: string): string {
       <ul role="list">
         {nav.links.map((link) => (
           <li>
-            <a href={withBase(link.href)} class="header-nav-link">
+            <a href={navHref(link.href)} class="header-nav-link">
               {link.label}
             </a>
           </li>
@@ -112,12 +112,12 @@ function withBase(href: string): string {
       <ul role="list">
         {nav.links.map((link) => (
           <li>
-            <a href={withBase(link.href)} class="mobile-nav-link">
+            <a href={navHref(link.href)} class="mobile-nav-link">
               {link.label}
             </a>
           </li>
         ))}
-        <li><a href="#contacto" class="btn btn--primary mobile-nav-cta">{nav.cta}</a></li>
+        <li><a href={navHref('#contacto')} class="btn btn--primary mobile-nav-cta">{nav.cta}</a></li>
       </ul>
     </nav>
   </div>

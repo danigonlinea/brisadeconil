@@ -1,5 +1,5 @@
 ---
-title: "Hundefreundliche Strände in Conil: Komplette Guide 2026"
+title: "Hundefreundliche Strände in Conil: Der komplette Guide 2026"
 description: "Kann ich meinen Hund mit an den Strand in Conil nehmen? Hier die echten Regeln, welche Strände Hunde erlauben und wie du deinen Urlaub mit Haustier genießt."
 pubDate: "2026-09-03"
 tags: ["hunde", "strände", "haustiere", "guide"]
@@ -14,7 +14,7 @@ Die kurze Antwort: **es kommt auf die Jahreszeit und den Strand an**. Die lange 
 
 ## Die Regeln: Saison vs. außerhalb der Saison
 
-Während der **Badesaison** (etwa Mai bis Oktober) verbieten die Regelungen der andalusischen Regierung Hunden den Zugang zu den Hauptstränden. Das betrifft Los Bateles, La Fontanilla und die belebtenten Buchten.
+Während der **Badesaison** (etwa Mai bis Oktober) verbieten die Regelungen der andalusischen Regierung Hunden den Zugang zu den Hauptstränden. Das betrifft Los Bateles, La Fontanilla und die belebten Buchten.
 
 **Außerhalb der Saison** (November bis April) ändert sich das: viele Strände erlauben Hunde mit weniger Einschränkungen, und einige haben sogar dafür vorgesehene Bereiche.
 

@@ -8,6 +8,8 @@ translations:
   de: "zombie-zone-conil"
 ---
 
+> This guide covers the 3 October 2026 event, which has already passed.
+
 If you've been reading me for a while, you'll know I usually announce two things: the arrival of good weather and the bluefin tuna season. This time it's something very different, and it's an initiative I think is brilliant: **Conil Town Council has organised a Zombie Zone**. On Saturday 3 October 2026, several streets in town will become the setting for a live-action horror game lasting four hours.
 
 It's not the first time: the Town Council has been bringing this event to Conil for several years now, and each edition comes back stronger. If you missed it last year, this is your chance to see it live.
@@ -28,7 +30,7 @@ As the Councillor for Festivals, Lázaro Canto, put it: *"we want to continue of
 - **Duration**: about four hours of live gameplay.
 - **Location**: streets of Conil de la Frontera (the exact meeting point is announced by the organisers).
 - **Price**: tickets from €9.90 depending on the category, with a **special price for those registered as residents of Conil**.
-- **Registration**: now open, via the official link shared by the Town Council: [t.ly/GuoE9](https://t.ly/GuoE9) (takes you to the official ticket sales platform).
+- **2026 registration**: the Town Council shared this link for the event: [t.ly/GuoE9](https://t.ly/GuoE9) (takes you to the official ticket sales platform).
 
 One important detail: the organisers recommend checking in **a couple of hours before the start**, and the exact time is published in the game's rules. For an event like this, it makes sense for it to start in the late afternoon, so confirm the exact time on the official website before planning your evening.
 
@@ -66,7 +68,7 @@ If you're thinking of signing up from outside Conil, don't hesitate too much: Oc
 
 In fact, if you're taking the October bank holiday or a getaway at the end of the month, you might be interested in my post about [Conil in November and the low season](/en/blog/conil-in-november/): much of that logic (prices, tranquillity, a real town) already applies in October.
 
-And if you're up for some dates, [check availability](/#contacto): I'll be waiting for you at the apartment, eight minutes from the zombie epicentre. And I promise not to scream too much if I cross paths with the horde on the way.
+And if you're up for some dates, [check availability](/en/#contacto): I'll be waiting for you at the apartment, eight minutes from the zombie epicentre. And I promise not to scream too much if I cross paths with the horde on the way.
 
 ## More events in Conil this October
 

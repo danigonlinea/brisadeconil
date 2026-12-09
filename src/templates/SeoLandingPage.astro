@@ -60,7 +60,7 @@ const webPageSchema = {
       this page in the current locale and links to the other locales' homes.
       solid: the landing hero is light, so the transparent-header variant would
       render white nav links on a pale background. */}
-  <Header nav={content.nav} locale={locale} switchTargets={singleLocaleSwitchTargets(locale, `/${copy.slug}/`)} solid />
+  <Header localSections nav={content.nav} locale={locale} switchTargets={singleLocaleSwitchTargets(locale, `/${copy.slug}/`)} solid />
 
   <main id="main-content" tabindex="-1">
     <!-- SEO hero -->

@@ -28,9 +28,9 @@ Every blog post SHALL include at least one contextual internal link to the apart
 
 ### CNT-5: FAQ additions from search queries
 The FAQ SHALL include answers to:
-- Are dogs allowed in the apartment?
-- Is there parking near the market/beaches?
-- What's the best way to get to Roche beach?
+- Are dogs allowed in the apartment? The existing pets answer SHALL state that pets are not allowed.
+- Is there parking near the market? Cover this in the existing parking answer.
+- What's the best way to get to the Roche coves? Describe the route without a single journey time for all coves.
 
 ## MODIFIED Requirements
 

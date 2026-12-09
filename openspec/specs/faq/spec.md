@@ -1,8 +1,8 @@
 # FAQ — Spec (Source of Truth)
 
 The FAQ section lives in `src/content/{es,en,de}.ts` under the `faq` object.
-It renders via `FAQSection.astro` (which generates `FAQPage` JSON-LD) and
-`FAQAccordion.tsx` (React island).
+`FAQSection.astro` renders the accordion with native HTML `details` and
+`summary` elements and generates the `FAQPage` JSON-LD.
 
 ## Requirements
 

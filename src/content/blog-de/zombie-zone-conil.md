@@ -8,6 +8,8 @@ translations:
   en: "zombie-zone-conil"
 ---
 
+> Dieser Artikel bezieht sich auf den bereits vergangenen Termin am 3. Oktober 2026.
+
 Wenn ihr mich schon länger lest, wisst ihr, dass ich normalerweise zwei Dinge ankündige: das gute Wetter und die Thunfisonfangsaison. Diesmal ist es etwas ganz anderes, und es ist eine Initiative, die ich großartig finde: **der Stadtrat von Conil hat eine Zombie Zone organisiert**. Am Samstag, den 3. Oktober 2026, werden mehrere Straßen des Ortes für vier Stunden zum Schauplatz eines Live-Action-Horrorspiels.
 
 Es ist nicht das erste Mal: Der Stadtrat bringt dieses Event seit mehreren Jahren nach Conil, und jede Ausgabe kommt stärker zurück. Wenn ihr es letztes Jahr verpasst habt, ist dies eure Chance, es live zu erleben.
@@ -28,7 +30,7 @@ Wie der Festabteilungsstadtrat Lázaro Canto es formulierte: *"wir wollen weiter
 - **Dauer**: etwa vier Stunden Live-Spiel.
 - **Ort**: Straßen von Conil de la Frontera (der genaue Treffpunkt wird von den Organisatoren bekannt gegeben).
 - **Preis**: Tickets ab 9,90 € je nach Kategorie, mit **Sonderpreis für diejenigen, die in Conil gemeldet sind**.
-- **Anmeldung**: jetzt offen, über den offiziellen Link, den der Stadtrat geteilt hat: [t.ly/GuoE9](https://t.ly/GuoE9) (führt zur offiziellen Ticketplattform).
+- **Anmeldung für 2026**: Die Gemeinde veröffentlichte für die Veranstaltung diesen Link: [t.ly/GuoE9](https://t.ly/GuoE9) (führt zur offiziellen Ticketplattform).
 
 Ein wichtiges Detail: Die Organisatoren empfehlen, **ein paar Stunden vor Beginn** einzuchecken, und die genaue Zeit wird in den Spielregeln veröffentlicht. Für ein Event dieser Art ist es sinnvoll, dass es am späten Nachmittag beginnt, also bestätigt die genaue Zeit auf der offiziellen Website, bevor ihr euren Abend plant.
 
@@ -66,7 +68,7 @@ Wenn ihr darüber nachdenkt, euch von außerhalb Conil anzumelden, zögert nicht
 
 Wenn ihr den Oktober-Feiertag oder einen Kurzurlaub Ende des Monats plant, könnte euch mein Beitrag über [Conil im November und die Nebensaison](/de/blog/conil-im-november/) interessieren: Viele dieser Logik (Preise, Ruhe, ein echter Ort) gilt bereits im Oktober.
 
-Und wenn ihr euch für Daten entscheidet, [prüft die Verfügbarkeit](/#contacto): Ich erwarte euch in der Wohnung, acht Minuten vom Zombie-Epicenter entfernt. Und ich verspreche, nicht zu viel zu schreien, wenn ich der Horde über den Weg laufe.
+Und wenn ihr euch für Daten entscheidet, [prüft die Verfügbarkeit](/de/#contacto): Ich erwarte euch in der Wohnung, acht Minuten vom Zombie-Epicenter entfernt. Und ich verspreche, nicht zu viel zu schreien, wenn ich der Horde über den Weg laufe.
 
 ## Weitere Veranstaltungen in Conil im Oktober
 

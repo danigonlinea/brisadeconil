@@ -26,7 +26,7 @@ Desde ahí, casco histórico sin mapa: **callejuelas encaladas, geranios, patios
 
 ## Día 2 — Playa seria: calas de Roche
 
-**Mañana.** Hoy toca la excursión corta: las **calas de Roche** — y si quieres saber más de la ruta, [aquí va el detalle del senderismo](/blog/senderismo-acantilados-de-roche/)., hacia el norte (en coche, quince minutos; hay bus en temporada). Lleva agua, sombrero y zapatillas para la bajada: son senderos entre acantilados, con su pendiente, pero el premio es arena fina, agua transparente y silencio.
+**Mañana.** Hoy toca la excursión corta: las **calas de Roche** al norte de Conil. En temporada puedes ir en autobús. Si no hay servicio, sigue [la ruta de los acantilados](/blog/senderismo-acantilados-de-roche/) a pie o quédate en La Fontanilla si prefieres un paseo más corto. Lleva agua, sombrero y zapatillas para la bajada: son senderos entre acantilados, con su pendiente, pero el premio es arena fina, agua transparente y silencio.
 
 Mis favoritas: **Camarón y Puntalejos** por accesibles, **Cala Lee** si quieres la sensación de descubrimiento. Baja con marea bajando: al subir la marea pierden buena parte de arena.
 

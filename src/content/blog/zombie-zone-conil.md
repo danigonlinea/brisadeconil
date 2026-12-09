@@ -8,6 +8,8 @@ translations:
   de: "zombie-zone-conil"
 ---
 
+> Esta guía corresponde a la edición del 3 de octubre de 2026, una fecha que ya ha pasado.
+
 Si me leéis desde hace tiempo, sabréis que por aquí suelo anunciar dos cosas: la llegada del buen tiempo y la de la almadraba. Esta vez toca algo muy distinto, y es una iniciativa que me parece estupenda: **el Ayuntamiento de Conil ha organizado una Zombie Zone**. El sábado 3 de octubre de 2026, varias calles del pueblo se convierten durante cuatro horas en el escenario de un juego de terror en vivo.
 
 No es la primera vez: el Ayuntamiento lleva varios años trayendo este evento a Conil, y cada edición vuelve con más fuerza. Si el año pasado os lo perdisteis, esta es la oportunidad de verlo en directo.
@@ -28,7 +30,7 @@ Tal y como lo presentó el concejal de Fiestas, Lázaro Canto: *"queremos seguir
 - **Duración**: unas cuatro horas de juego en vivo.
 - **Lugar**: calles de Conil de la Frontera (el punto exacto lo comunica la organización).
 - **Precio**: entradas desde 9,90 € según modalidad, con **precio especial para quienes estén empadronados en Conil**.
-- **Inscripciones**: ya abiertas, en el enlace oficial que compartió el Ayuntamiento: [t.ly/GuoE9](https://t.ly/GuoE9) (lleva a la plataforma oficial de venta de entradas del evento).
+- **Inscripciones de 2026**: se anunciaron en el enlace que compartió el Ayuntamiento: [t.ly/GuoE9](https://t.ly/GuoE9) (lleva a la plataforma oficial de venta de entradas del evento).
 
 Un detalle importante: la organización recomienda hacer el **check-in un par de horas antes del inicio**, y el horario concreto de este se publica en la normativa del juego. Lo lógico en un evento de este tipo es que empiece al caer la tarde, así que confirmad el horario exacto en la web oficial antes de organizar la tarde-noche.
 

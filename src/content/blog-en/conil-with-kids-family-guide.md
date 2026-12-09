@@ -42,6 +42,6 @@ This is the perfect age for **surf or paddle lessons** at Bateles or El Palmar �
 
 Our apartment is designed for small families (up to 3 people): bedroom with double bed and sofa bed in the living room, full kitchen to cook for little ones what they eat at home, dishwasher — worth its weight in gold during vacation with kids — and washing machine to come back with a half-empty suitcase. All on the first floor in the heart of the old town, eight-ten minutes from the beach and right across from the market: zero car on a daily basis.
 
-If your question is about dates, [check availability](/#contacto).
+If your question is about dates, [check availability](/en/#contacto).
 
 And if you're still choosing a beach for the first day, [I have the guide by profile](/en/blog/conil-beaches-guide/) — family, surf, hidden cove or dog included.
