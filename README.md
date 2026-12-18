@@ -8,7 +8,7 @@ Astro (SSG) - React islands - PhotoSwipe - sharp - Web3Forms contact API - CSS c
 
 ## Requirements
 
-- node 26.15.0 (see `.nvmrc`; engines require >=26.15.0)
+- node 26.15.1 (see `.nvmrc`; engines require >=26.15.1)
 - npm (package-lock.json is tracked)
 - No test framework. No other SDK needed.
 
