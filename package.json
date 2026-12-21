@@ -23,14 +23,14 @@
     "globals": "^17.15.0",
     "sharp": "^0.35.6",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",
     "@astrojs/sitemap": "^3.7.8",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "photoswipe": "^5.4.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
