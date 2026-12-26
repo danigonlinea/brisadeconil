@@ -45,3 +45,5 @@ Wenn du den Nachmittag wählst, plane die Rückkehr mit Licht: auf der Klippe wi
 Wenn die ganze Wanderung zu viel scheint: fahre oder nimm den Bus in die Gegend um Roche, geh nur den Klippenabschnitt (vierzig Minuten, flach), und ende mit einem Bad in **Cala Lee**. Dieselbe Klippe, dieselben Buchten, halber Aufwand.
 
 [Mehr über die Buchten und Strände hier](/de/blog/straende-von-conil/) — und wenn du das volle Conil-Erlebnis ohne Auto willst, [enthält das 3-Tage-Programm](/de/blog/conil-3-tage-ohne-auto/) diese Wanderung am dritten Tag.
+
+Wenn deine Frage zu Daten ist, [Verfügbarkeit fragen](/de/#contacto).

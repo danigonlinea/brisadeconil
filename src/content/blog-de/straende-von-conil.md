@@ -1,6 +1,6 @@
 ---
 title: "Die Strände von Conil: welcher passt zu dir — Familie, Hund, Surf oder Ruhe"
-description: "Die besten Strände in Conil de la frontera für jeden Plan: familienfreundlich, versteckte Buchten, Surf und die Sache mit den Hunden. Die ehrliche Übersicht deines Gastgebers."
+description: "Die besten Strände in Conil de la Frontera für jeden Plan: familienfreundlich, versteckte Buchten, Surf und die Sache mit den Hunden. Die ehrliche Übersicht deines Gastgebers."
 pubDate: "2026-08-13"
 tags: ["straende", "ratgeber", "familien"]
 translations:
@@ -12,7 +12,7 @@ Diese Frage stellen mir alle Gäste bei der Ankunft, das Handtuch schon halb gef
 
 Und meine Antwort ist immer dieselbe: **das hängt davon ab, wer du heute bist**. Eine Familie mit zwei Kleinen und Buggy braucht einen anderen Strand als ein Paar auf der Suche nach Stille oder ein Surfer, wenn der Levante Wellen ankündigt. Conil hat vierzehn Kilometer Küste — das Problem ist nicht, einen Strand zu finden, sondern gut zu wählen.
 
-## Die besten Strände in Conil de la frontera
+## Die besten Strände in Conil de la Frontera
 
 Wenn du eine schnelle Liste von **Stränden in Conil de la frontera** suchst, hier sind alle die ich empfehle, sortiert nach Stil:
 

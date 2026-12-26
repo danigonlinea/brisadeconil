@@ -1,6 +1,6 @@
 ---
 title: "Guía de playas de Conil por perfil: familia, perro, surf o tranquilidad"
-description: "Playas de Conil para cada plan: familiar, calas escondidas, surf y perros. La guía de tu anfitrión en Conil con trucos de aparcamiento."
+description: "Playas en Conil de la Frontera para cada plan: familiar, calas escondidas, surf y perros. La guía de tu anfitrión, con trucos de aparcamiento."
 pubDate: "2026-08-13"
 tags: ["playas", "guias", "familias"]
 translations:
@@ -14,7 +14,7 @@ Y mi respuesta siempre es la misma: **depende de quién seas hoy**. No es la mis
 
 Así que aquí va la guía que me habría gustado tener cuando yo vine por primera vez. Por perfiles, como quien reparte cartas.
 
-## Las mejores playas de Conil de la frontera
+## Las mejores playas de Conil de la Frontera
 
 Si lo que buscas es una lista rápida de **playas en Conil de la frontera**, aquí van todas las que recomiendo, ordenadas por estilo:
 
@@ -57,3 +57,5 @@ Por eso te dejé escrita [mi guía honesta de parking en agosto](/blog/parking-g
 Y si después de tanta playa te queda hambre — literal — [aquí está el artículo del atún rojo de almadraba](/blog/atun-rojo-de-almadraba-en-conil/). Eso merece otro artículo entero.
 
 Nos vemos en la orilla.
+
+Si tu duda es sobre fechas, [consulta disponibilidad](/#contacto).

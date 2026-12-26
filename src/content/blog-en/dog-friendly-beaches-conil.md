@@ -37,3 +37,5 @@ If you're traveling in peak season with your dog, all is not lost:
 ## What you should know if you visit Conil with your dog
 
 Although the apartment doesn't accept pets, Conil is a town where dogs are welcome in many places: terraces, promenades and off-season, also on the beaches. Here are the best beaches and routes so you can plan your trip without having to ask.
+
+If your question is about dates, [check availability](/en/#contacto).
