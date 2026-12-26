@@ -2,6 +2,7 @@
 title: "Conil Food Market: What I Buy Every Week (and How I Cook It)"
 description: "Conil's Mercado de Abastos, told by a local: opening hours, what to order at each stall, what's in season, and two easy recipes to make in the apartment."
 pubDate: "2026-08-20"
+updatedDate: "2026-12-26"
 tags: ["gastronomy", "market", "tips"]
 translations:
   es: "mercado-de-abastos-de-conil"
@@ -56,4 +57,4 @@ Because the market is the difference between visiting Conil and **living Conil f
 
 And yes, it's also cheaper. Many families staying with us shop at the market twice a week and eat out for dinner two nights. It works out cheaper and you eat better.
 
-[Check dates here](/en/#contacto) — and if you're still deciding what to do during your stay, [our 3-day car-free itinerary](/en/blog/conil-3-days-no-car/) starts right here, at the market. And if you want to know what to do with the bluefin tuna you buy: [I've written the full guide](/en/blog/bluefin-tuna-almadraba-conil/) — season, where to eat it, and how I cook it at home.
+[Book and wake up steps from the market](/en/#contacto) — and if you're still deciding what to do during your stay, [our 3-day car-free itinerary](/en/blog/conil-3-days-no-car/) starts right here, at the market. And if you want to know what to do with the bluefin tuna you buy: [I've written the full guide](/en/blog/bluefin-tuna-almadraba-conil/) — season, where to eat it, and how I cook it at home.
