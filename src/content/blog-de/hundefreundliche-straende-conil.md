@@ -37,3 +37,5 @@ Wenn du in der Hauptsaison mit deinem Hund reist, ist nicht alles verloren:
 ## Was du wissen solltest wenn du mit Hund nach Conil reist
 
 Obwohl die Wohnung keine Haustiere akzeptiert, ist Conil ein Ort wo Hunde an vielen Orten willkommen sind: Terrassen, Promenaden und außerhalb der Saison auch an den Stränden. Hier sind die besten Strände und Routen damit du deinen Urlaub planen kannst ohne fragen zu müssen.
+
+Wenn deine Frage zu Daten ist, [Verfügbarkeit fragen](/de/#contacto).

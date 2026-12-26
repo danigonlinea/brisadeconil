@@ -37,3 +37,5 @@ Si viajas en temporada alta con tu perro, no todo está perdido:
 ## Lo que debes saber si visitas Conil con tu perro
 
 Aunque el apartamento no admite mascotas, Conil es un pueblo donde los perros son bienvenidos en muchos sitios: terrazas, paseos marítimos y fuera de temporada, también en las playas. Aquí te dejo las mejores playas y rutas para que puedas planificar tu viaje sin necesidad de preguntar.
+
+Si tu duda es sobre fechas, [consulta disponibilidad](/#contacto).

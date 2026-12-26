@@ -65,3 +65,5 @@ Thunfisch in 2 cm dicke Stücke schneiden. Pfanne sehr heiß, Öl, jede Seite 90
 Wenn du im Apartment kochst und etwas übrig hast, **stell es in den Gemeinschaftskühlschrank im Markt** — nein, Scherz. Frag am Markt, wo du die besten Reste kaufen kannst, wenn du zu viel gekauft hast.
 
 Und wenn du erst mal wissen willst, wo du mit dem Essen hin sollst, [hast du hier den Strand-Führer](/de/blog/straende-von-conil/) — manche Strände haben die besten Strandbars zum Essen mit Meerblick.
+
+Wenn deine Frage zu Daten ist, [Verfügbarkeit fragen](/de/#contacto).
