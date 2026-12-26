@@ -144,7 +144,7 @@
 
 ## 5. Calendario Editorial — 8 Posts Priorizados por Oportunidad
 
-> **Estado (agosto 2026):** los 8 posts del calendario están publicados en `src/content/blog/`. Los posts 1 y 4 están además traducidos a EN y DE (`src/content/blog-en/`, `src/content/blog-de/`); el resto sigue solo en español.
+> **Estado (actualizado 26-12-2026):** los 8 posts del calendario están publicados y, además, todos los posts del blog (15 en ES: `src/content/blog/`) tienen traducción recíproca en EN (`src/content/blog-en/`, 15) y DE (`src/content/blog-de/`, 15). El detalle de pendientes vivos está en `docs/PLAN-ACCION-2026-12-26.md`.
 
 | # | Título (ES) | Keyword Objetivo | Ángulo / Gancho | Mejor Temporada Publicar | Palabras | ¿Traducir EN/DE? |
 |---|-------------|------------------|-----------------|--------------------------|----------|------------------|
