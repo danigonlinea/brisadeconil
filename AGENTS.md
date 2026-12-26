@@ -2,6 +2,8 @@
 
 Rules for coding agents. The testing policy in "Testing and Verification" is the owner's premise.
 
+For on-demand npm dependency updates, follow [update-dependencies](.agents/skills/update-dependencies/SKILL.md).
+
 ## Testing and Verification
 
 Use only the following verification methods by default: **typecheck, lint
