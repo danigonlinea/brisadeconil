@@ -2,6 +2,7 @@
 title: "Mercado de Abastos de Conil: qué compro yo cada semana (y cómo lo cocino)"
 description: "El Mercado de Abastos de Conil contado por un vecino: horarios, qué pedir en cada puesto, productos de temporada y recetas para hacer en el apartamento."
 pubDate: "2026-08-20"
+updatedDate: "2026-12-26"
 tags: ["gastronomia", "mercado", "consejos"]
 translations:
   en: "conil-food-market-guide"
@@ -56,4 +57,4 @@ Y sí, también es más barato. Muchas familias que se alojan con nosotros hacen
 
 Y si aún estás decidiendo qué hacer en tu estancia, [nuestro itinerario de 3 días sin coche](/blog/conil-en-3-dias-sin-coche/) empieza justo aquí, en el mercado.
 
-**¿Te vienes a vivir Conil una semana?** El mercado está justo enfrente del apartamento, cruzando la carretera por el paso de peatones. Tenerlo ahí convierte cualquier cena en un plan. [Consulta disponibilidad para tus fechas](/#contacto).
+**¿Te vienes a vivir Conil una semana?** El mercado está justo enfrente del apartamento, cruzando la carretera por el paso de peatones. Tenerlo ahí convierte cualquier cena en un plan. [Reserva y despierta a pasos del mercado](/#contacto).

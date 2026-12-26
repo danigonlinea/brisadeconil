@@ -1,33 +1,61 @@
 # Plan de acción — 2026-12-26
 
-Estado verificado sobre `origin/main` (Node 26.15.1): PR #86–#92 mergeados y desplegados; `docs/analisis-repositorio-y-siguientes-pasos.md` y `docs/research-conil.md` actualizados al estado real.
+Estado verificado sobre `main` (Node 26.15.1): PR #86–#93 mergeados y desplegados; decisiones del dueño aplicadas en esta rama (posts de perros, CTA del mercado, integración del `stash@{0}`) y pendientes de fotos y confirmación de Web3Forms documentados abajo.
 
 ## Ya resuelto (no rehacer)
 
 - Integridad SEO: `scripts/audit-build-seo.py dist` en CI y `validate.sh`; 60 páginas, 0 problemas.
-- Traducciones recíprocas ES/EN/DE: 15×3 posts, 0 problemas.
+- Traducciones recíprocas ES/EN/DE: 15×3 = 45 posts, 0 problemas.
 - Consentimiento explícito Aceptar / Solo lo esencial, sin scroll, con revocación; formulario directo a Web3Forms.
 - Auditoría de dependencias: 0 vulnerabilidades (`css-select ^7` override, PR #90).
-- `openspec/changes/seo-content-from-search-queries` archivado en `openspec/changes/archive/2026-12-26-seo-content-from-search-queries/`; casillas auditadas (CTA estándar añadido a posts de perros ES/EN/DE, Roche EN/DE, mercado DE y guía de playas ES; frase exacta y H2 «Frontera» en las tres guías; resto diferido abajo).
+- `openspec/changes/seo-content-from-search-queries` archivado en `openspec/changes/archive/2026-12-26-seo-content-from-search-queries/`; casillas auditadas.
+- **Posts de perros (ES/EN/DE)**: normativa municipal real y distancias andando añadidas.
+  - Normativa: **Ordenanza de Usos y Aprovechamientos de las Playas del término municipal de Conil de la Frontera** (aprobada el 15-10-2024, publicada en el BOP de Cádiz nº 208 de 28-10-2024). Art. 4: temporada de playas del 1 de mayo al 31 de octubre. Art. 17: prohibidos los animales en playas y zonas de baño durante la temporada; playas naturales prohibidas todo el año; fuera de temporada, permitidos solo en las **playas urbanas** (Bateles, Fontanilla, Fuente del Gallo y Roche, según la infografía municipal), del 1 de noviembre al 30 de abril, remitiendo a la **Ordenanza Municipal Reguladora de la Tenencia de Animales de Compañía** (art. 12): correa obligatoria con collar homologado e identificación; más de 20 kg con bozal, correa resistente y no extensible y adulto capacitado; exentos perros guía y de salvamento. Excrementos: recogida inmediata (Ordenanza Municipal sobre Protección Ambiental, art. 294). El post enlaza la noticia del Ayuntamiento con la ordenanza: https://www.conildelafrontera.es/noticias/715-ordenanza-de-usos-y-aprovechamientos-de-las-playas
+  - Corrección de datos: El Palmar es término de Vejer de la Frontera (no de Conil) y las calas de Roche son playas naturales (prohibidas todo el año), no zona tolerante.
+  - Distancias a pie desde C/ Rosa de los Vientos, frente al Mercado de Abastos (36.2793, -6.0883), con ruta peatonal de OpenStreetMap (Valhalla, consultado el 26-12-2026), a paso tranquilo: Los Bateles 0,8 km al acceso más cercano (9-10 min) / 1,1 km al centro (13 min); La Fontanilla 0,8 km al extremo sur (9-10 min) / 1,5 km al centro (18 min); Fuente del Gallo 2,5 km (30 min); Roche 9,9 km por el sendero de los acantilados (~2 h; 11 km / ~30 min en coche); Castilnovo 2,1 km (24 min); Cala del Puntalejo 3,3 km (40 min); Cala del Aceite 5,0 km (~62 min).
+- **CTA reforzado del Mercado de Abastos (ES/EN/DE)**: aplicado el copy propuesto en el OpenSpec: «Reserva y despierta a pasos del mercado» / «Book and wake up steps from the market» / «Buche und erwache Schritte vom Markt entfernt».
+- **`stash@{0}`**: integrado en la rama `chore/update-dependencies-skill`: skill `.agents/skills/update-dependencies/` (SKILL.md + script), referencia en `AGENTS.md` y `.opencode/opencode.json` con `plugin: []`. Validado con `bash -n` y los gates de la rama.
 
-## Decisiones del dueño (no tomadas por agentes)
+## Pendiente del dueño (no puede hacerlo un agente)
 
-1. **Posts de perros**: añadir requisito de correa y distancias andando desde el apartamento; requiere confirmar normativa municipal y datos reales. Recomendación: redactar en ES y traducir a EN/DE en el mismo ciclo.
-2. **CTA reforzado Mercado de Abastos**: copy propuesto en OpenSpec («Reserva y despierta a pasos del mercado»); hoy conserva el CTA estándar de disponibilidad.
-3. **Fotos propias**: no hay foto del mirador de Roche ni imágenes destacadas en `public/gallery/` (solo 11 fotos del apartamento). Recomendación: sesión de fotos y usar `image` + `imageAlt` en frontmatter; después `npm run optimize:gallery` si se añaden a la galería.
-4. **Formulario Web3Forms**: confirmar que un envío real llega al correo del anfitrión en producción.
-5. **Testimonios**: ya no existen placeholders en `src/content/` (se eliminaron en `4039d23`), así que no hay nada que inventar ni borrar. Recomendación: si se quiere prueba social, recopilar 3–5 reseñas reales verificadas (Google/Booking) con permiso escrito y añadirlas como valores en `src/content/{es,en,de}.ts`; mientras tanto, no reabrir la sección.
+### 1. Fotos propias — exactamente qué falta y dónde
+
+Estado actual: `public/gallery/` solo contiene 11 fotos del apartamento (`aseo-cara-1`, `azotea-comunitaria`, `cocina-cara-1/2/3`, `dormitorio-cara-a/b`, `entrada`, `recibidor`, `salon-cara-1/2`); `public/images/` no existe; ningún post del blog declara `image`/`imageAlt`, así que los 45 posts no muestran imagen destacada y su OG cae a `public/og-image.jpg`.
+
+| Foto que falta | Dónde va | Cómo |
+|---|---|---|
+| **Mirador de los acantilados de Roche** (vista de las calas/acantilado desde el mirador). Es requisito del OpenSpec archivado (CNT-6). | `src/content/blog/senderismo-acantilados-de-roche.md`, `src/content/blog-en/hiking-roche-cliffs.md`, `src/content/blog-de/wanderung-klippen-roche.md` | Guardar en `public/images/blog/roche-mirador.jpg` (crear la carpeta) y añadir en el frontmatter de los tres ficheros `image: "/images/blog/roche-mirador.jpg"` + `imageAlt: "<alt descriptivo>"`. Se renderiza como imagen destacada y alimenta `BlogPosting`/OG. |
+| **Puestos del Mercado de Abastos** (pescadería, frutería/verdulería, barras del interior) — recomendado por `docs/research-conil.md` (post #6) | `src/content/blog/mercado-de-abastos-de-conil.md`, `src/content/blog-en/conil-food-market-guide.md`, `src/content/blog-de/markt-von-conil.md` | `public/images/blog/mercado-*.jpg` + `image`/`imageAlt` en el frontmatter; opcionalmente una imagen inline en el cuerpo con `![alt](/images/blog/mercado-….jpg)`. |
+| **Imagen destacada del post de perros** (opcional, no la exige el OpenSpec): Los Bateles o La Fontanilla con perro fuera de temporada | `src/content/blog/perros-playas-conil.md`, `src/content/blog-en/dog-friendly-beaches-conil.md`, `src/content/blog-de/hundefreundliche-straende-conil.md` | Mismo mecanismo: `public/images/blog/…` + `image`/`imageAlt`. |
+| **Imagen destacada del resto de posts** (opcional) | cada `.md` de `src/content/blog/`, `blog-en/`, `blog-de/` | Mismo mecanismo; una foto por post en `public/images/blog/`. |
+
+Notas: no poner fotos de blog en `public/gallery/` — esa carpeta es la galería del apartamento y la escanea `npm run optimize:gallery`, que regenera `src/data/gallery-manifest.ts` (si algún día se añaden fotos del apartamento, ejecutar `npm run optimize:gallery` y commitear el manifiesto y `optimized/`). Para las fotos de blog basta JPG/WebP de 1600 px de ancho máximo; `imageAlt` es obligatorio en el schema en cuanto se define `image`.
+
+### 2. Formulario Web3Forms — cómo confirmarlo en producción (envío real = dueño)
+
+Contexto: en producción el formulario es cliente puro; `src/components/ContactForm.tsx` hace POST a `https://api.web3forms.com/submit` con `PUBLIC_WEB3FORMS_KEY`, que el build inyecta desde el secret `WEB3FORMS_KEY` de GitHub Actions (`.github/workflows/deploy.yml`, job `build`). El endpoint `src/pages/api/contact.ts` está dormido en GitHub Pages.
+
+Pasos para confirmarlo:
+
+1. GitHub → Settings → Secrets and variables → Actions: confirmar que existe `WEB3FORMS_KEY`. Si hay duda del valor, volver a pegar la access key de Web3Forms y relanzar el workflow «Deploy to GitHub Pages» con `workflow_dispatch` para hornearla en el build.
+2. Abrir https://www.brisadeconil.com/ (o `/#contacto`), rellenar el formulario con un email real y enviar; debe aparecer el mensaje de éxito del formulario.
+3. Confirmar que el correo llega al buzón configurado en la cuenta de Web3Forms (revisar spam) y, opcionalmente, que la entrada aparece en el panel de Web3Forms (Submissions).
+4. En DevTools → Network, el POST a `api.web3forms.com/submit` debe responder `{"success":true}`; si no, mirar `message` (key inválida, dominio no permitido, etc.).
+5. Opcional: confirmar en GA4 el evento `generate_lead`.
+
+Si falla: comprobar el secret y relanzar Deploy; si la key tiene restricción de dominio, añadir `brisadeconil.com` en Web3Forms.
+
+### 3. Testimonios
+
+Ya no existen placeholders en `src/content/` (se eliminaron en `4039d23`), así que no hay nada que inventar ni borrar. Recomendación: si se quiere prueba social, recopilar 3–5 reseñas reales verificadas (Google/Booking) con permiso escrito y añadirlas como valores en `src/content/{es,en,de}.ts`; mientras tanto, no reabrir la sección.
 
 ## Por revisar (bajo riesgo, siguientes pasos)
 
-1. Sección 5 de `docs/research-conil.md`: ya refleja 15×3 posts; revisar si conviene anotar los posts publicados después de agosto (Navidad, enero, noviembre, etc.).
-2. GA4 y Search Console: revisar datos reales para elegir el siguiente contenido del calendario editorial.
-3. `scripts/` y `validate.sh` siguen en bash/python; no hay necesidad medida de reescribir runtime (sin ganancia demostrada).
-4. Revisar periódicamente `npm audit` en CI tras nuevas advisories (el override `css-select ^7` cubre `domutils@4.1.2`).
-
-## WIP conservado: `git stash@{0}`
-
-Contiene, del 6 de diciembre, cambios sin commitear ajenos a esta fase: `.agents/skills/update-dependencies/SKILL.md` y `scripts/update-dependencies.sh` (skill de actualización de dependencias npm, 18 + 78 líneas), más `AGENTS.md` (referencia al skill) y `.opencode/opencode.json` (`plugin: []`). No se ha borrado. Recomendación: integrarlo en un PR `chore(deps)` revisando antes el script (usa `gh pr merge` y `npm ci --strict-peer-deps`; validar con `bash -n` y una ejecución real) o descartarlo si se prefiere el flujo manual; decisión del dueño. No se aplica directamente porque el árbol de `main` ya tiene `AGENTS.md` actualizado a Node 26.15.1 y el skill no está referenciado allí.
+1. `docs/research-conil.md` sección 6 dice «Faro Roche a 25 min andando»; la ruta peatonal medida es ~9,9 km / ~2 h desde el apartamento (OSM). Corregir ese dato si se toca el documento.
+2. Sección 5 de `docs/research-conil.md`: ya refleja 15×3 posts; revisar si conviene anotar los posts publicados después de agosto (Navidad, enero, noviembre, etc.).
+3. GA4 y Search Console: revisar datos reales para elegir el siguiente contenido del calendario editorial.
+4. `scripts/` y `validate.sh` siguen en bash/python; no hay necesidad medida de reescribir runtime (sin ganancia demostrada).
+5. Revisar periódicamente `npm audit` en CI tras nuevas advisories (el override `css-select ^7` cubre `domutils@4.1.2`).
 
 ## Descartado
 
