@@ -36,7 +36,7 @@ Nimm Wasser, Hut und Geduld beim Abstieg mit. Der Preis wird in Schweiß bezahlt
 
 Für Surfer ist die Adresse klar: **El Palmar**, zehn Minuten mit dem Auto, ist die Surf-Hauptstadt der Gegend — beständige Wellen, Surfschulen, entspannte Strandbars. Direkt in Conil funktioniert die **Mündung des Río Salado** für Kite und Windsurf.
 
-Kurz zum Wind, denn hier bestimmt er alles: **Levante** (aus Osten) bringt Wellen und wirbelt Sand auf; **Poniente** (aus Westen) bringt ruhigeres Wasser und die goldenen Sonnenuntergänge. Frag mich bei der Ankunft, was für die Woche vorhergesagt ist — danach plane ich meine eigenen Tage.
+Kurz zum Wind, denn hier bestimmt er alles: **Levante** (aus Osten) bringt Wellen und wirbelt Sand auf; **Poniente** (aus Westen) bringt ruhigeres Wasser und die goldenen Sonnenuntergänge. Wenn dein Tag dem Surfen gehört, schau vor der Zeitwahl in die Windvorhersage; wenn er der Terrasse und kühlen Bierchen gehört, bete für Poniente.
 
 ## Mit Hund
 

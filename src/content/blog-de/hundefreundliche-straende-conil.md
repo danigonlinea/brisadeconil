@@ -32,7 +32,7 @@ Wenn du in der Hauptsaison mit deinem Hund reist, ist nicht alles verloren:
 
 1. **Frühe Morgenspaziergänge entlang der Küste**: vor 10 Uhr sind viele Promenadenbereiche und Strandzugänge in Ordnung.
 2. **Wanderwege in der Nähe des Meeres**: die Roche-Klippen und der Weg nach Fuente del Gallo erlauben Hunde und bieten spektakuläre Aussichten.
-3. **Strände in Nachbarstädten**: einige nahegelegene Gemeinden haben lockerere Regeln. Frag mich und ich teile Optionen mit dir.
+3. **Strände in Nachbarstädten**: einige nahegelegene Gemeinden haben lockerere Regeln. Die Gemeindeverordnung der jeweiligen Ortschaft lohnt sich zu prüfen.
 
 ## Was du wissen solltest wenn du mit Hund nach Conil reist
 

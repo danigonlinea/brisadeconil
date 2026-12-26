@@ -36,7 +36,7 @@ Bring water, a hat and patience on the way down. The prize is paid for in sweat.
 
 For surfers the address is clear: **El Palmar**, ten minutes by car, is the surf capital around here — consistent waves, surf schools, laid-back beach bars. Within Conil itself, the **mouth of the Río Salado** works for kite and windsurf.
 
-A word on wind, because here it decides everything: **Levante** (easterly) brings waves and whips up sand; **Poniente** (westerly) brings calmer water and the golden sunsets. Ask me on arrival what's forecast for the week — that's how I plan my own days.
+A word on wind, because here it decides everything: **Levante** (easterly) brings waves and whips up sand; **Poniente** (westerly) brings calmer water and the golden sunsets. If your day is for surfing, check the wind forecast before picking a time; if it's for a terrace and cold beers, pray for Poniente.
 
 ## With a dog
 
