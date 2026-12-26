@@ -36,10 +36,10 @@ El repositorio está sano y los tres pasos que recomendaba el análisis anterior
 
 ## Debilidades que siguen abiertas
 
-1. **Contenido de los posts de perros**: faltan requisitos de correa y distancias andando desde el apartamento (datos normativos/de ubicación a confirmar; no inventar).
-2. **Fotos propias**: no hay imagen destacada ni foto del mirador de Roche en `public/gallery/` (solo 11 fotos del apartamento); el frontmatter no usa `image`/`imageAlt`.
-3. **Copy de CTA reforzado** en los posts del Mercado de Abastos: decisión del dueño; hoy usan el CTA estándar de disponibilidad.
-4. **Recepción real del correo** del formulario Web3Forms en producción: pendiente de confirmación del dueño.
+1. **Contenido de los posts de perros**: resuelto — normativa municipal real (ordenanza de playas 2024, temporada 1 mayo–31 octubre, playas urbanas 1 noviembre–30 abril, naturales prohibidas todo el año, correa/bozal) y distancias andando desde el apartamento verificadas (ver `docs/PLAN-ACCION-2026-12-26.md`).
+2. **Fotos propias**: sigue abierto. No hay imagen destacada ni foto del mirador de Roche en `public/gallery/` (solo 11 fotos del apartamento); el frontmatter no usa `image`/`imageAlt`. Lista exacta de fotos que faltan y dónde van en `docs/PLAN-ACCION-2026-12-26.md`.
+3. **Copy de CTA reforzado** en los posts del Mercado de Abastos: resuelto — aplicado en ES/EN/DE («Reserva y despierta a pasos del mercado» y sus equivalentes).
+4. **Recepción real del correo** del formulario Web3Forms en producción: sigue pendiente del dueño; procedimiento de confirmación en `docs/PLAN-ACCION-2026-12-26.md`.
 5. **Tests**: `AGENTS.md` prohíbe crear suites; la verificación sigue siendo typecheck, lint, build y auditoría SEO.
 
 ## Siguientes pasos
