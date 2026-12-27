@@ -144,7 +144,7 @@
 
 ## 5. Calendario Editorial — 8 Posts Priorizados por Oportunidad
 
-> **Estado (actualizado 26-12-2026):** los 8 posts del calendario están publicados y, además, todos los posts del blog (15 en ES: `src/content/blog/`) tienen traducción recíproca en EN (`src/content/blog-en/`, 15) y DE (`src/content/blog-de/`, 15). El detalle de pendientes vivos está en `docs/PLAN-ACCION-2026-12-26.md`.
+> **Estado (actualizado 27-12-2026):** los 8 posts del calendario están publicados y, además, todos los posts del blog (15 en ES: `src/content/blog/`) tienen traducción recíproca en EN (`src/content/blog-en/`, 15) y DE (`src/content/blog-de/`, 15). El detalle de pendientes vivos está en `docs/PLAN-ACCION-2026-12-26.md`.
 
 | # | Título (ES) | Keyword Objetivo | Ángulo / Gancho | Mejor Temporada Publicar | Palabras | ¿Traducir EN/DE? |
 |---|-------------|------------------|-----------------|--------------------------|----------|------------------|
@@ -159,6 +159,18 @@
 
 > **Criterio priorización**: (volumen búsqueda × intención comercial) ÷ dificultad SEO × **unicidad host**. Posts 1-5 cubren 70%+ tráfico informacional + dolor real (parking, niños, atún). Posts 6-8 fidelizan, capturan long-tail y posicionan "slow living".
 
+### Posts publicados después de agosto 2026 (7×3 ES/EN/DE)
+
+| Fecha | Título (ES) | Slug ES | Slug EN | Slug DE |
+|-------|-------------|---------|---------|---------|
+| 2026-09-03 | Perros en las playas de Conil: guía completa 2026 *(actualizado 2026-12-26)* | `perros-playas-conil` | `dog-friendly-beaches-conil` | `hundefreundliche-straende-conil` |
+| 2026-09-20 | Zombie Zone en Conil: el fin del mundo llega a nuestras calles el 3 de octubre | `zombie-zone-conil` | `zombie-zone-conil` | `zombie-zone-conil` |
+| 2026-10-01 | Ruta del Retinto y Ruta de la Tapa en Conil: el otoño gastronómico que no te puedes perder | `ruta-del-retinto-y-ruta-de-la-tapa-conil` | `retinto-route-tapa-route-conil` | `retinto-route-tapasse-route-conil` |
+| 2026-10-07 | Agenda de fin de semana en Cádiz: 12 planes para el puente de octubre | `agenda-fin-de-semana-cadiz-octubre` | `cadiz-weekend-agenda-october` | `cadiz-weekend-agenda-oktober` |
+| 2026-11-02 | Conil en enero: la romería de San Sebastián y el pueblo en calma | `conil-en-enero-romeria-san-sebastian` | `conil-in-january-san-sebastian-pilgrimage` | `conil-im-januar-wallfahrt-san-sebastian` |
+| 2026-11-02 | Diciembre en Conil: el puente, la Navidad y el pueblo sin prisas | `diciembre-en-conil-navidad-y-puente` | `conil-in-december-christmas` | `conil-im-dezember-weihnachten` |
+| 2026-11-28 | Navidad en Conil 2026: de las primeras luces a los Reyes por la playa | `navidad-conil-2026` | `navidad-conil-2026` | `navidad-conil-2026` |
+
 ---
 
 ## 6. Ángulo Calidad-de-Vida — Motivos Recurrentes (Lifestyle Host)
@@ -169,7 +181,7 @@ Estos motivos cruzan todo el contenido y diferencian la voz "anfitrión" vs. "gu
 |--------|-----------------------------------------------|---------------------|
 | **Slow living real** | Sin coche necesario; mercado, playa, torre, tapeo a <10 min andando. Ritmo español: comida 14h, cena 22h, paseo 23h. | "Desde el balcón ves abrir el mercado a las 8am; a las 23h escuchas risas en Plaza España." |
 | **Mercado de Abastos como templo** | Comprar pescado que pescó tu vecino; charlar con la frutera; desayunar tortillita en la barra de dentro. | Post #6 + Stories semanales "compra del sábado" → contenido evergreen + social. |
-| **Atardeceres faro (Roche / Trafalgar)** | Faro Roche a 25 min andando por acantilados; Trafalgar visible día claro. Poniente = luz dorada garantizada. | Post #7 + foto balcón apto atardecer → "mi oficina vespertina". |
+| **Atardeceres faro (Roche / Trafalgar)** | Faro Roche a ~9,9 km / ~2 h andando desde el apartamento por la ruta peatonal (OSM); Trafalgar visible día claro. Poniente = luz dorada garantizada. | Post #7 + foto balcón apto atardecer → "mi oficina vespertina". |
 | **Comunidad local viva** | Pescadores salen 6am; abuelas misa 12h; surfers café 9h; familias paseo 20h. No es decorado. | Entrevistas vecinos (pescadero, ceramista, monitor surf) → serie "Vecinos de Conil". |
 | **Estacionalidad como lujo** | Agosto = vida intensa; Noviembre = olas solo tuyas, retinto a 15€, parking gratis, wifi rápido = nomad heaven. | Post #8 + landing "workation Conil" (baja temp). |
 | **Autenticidad sin pose** | No "instagrammable": es real. Las calas requieren bajar escaleras; el viento Levante te despeina; el atún tiene espinas. | Honestidad en guías: "Roche no es para carritos", "Bateles agosto = toalla con toalla". |
