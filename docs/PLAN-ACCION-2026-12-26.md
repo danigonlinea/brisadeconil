@@ -15,6 +15,7 @@ Estado verificado sobre `main` (Node 26.15.1): PR #86–#93 mergeados y desplega
   - Distancias a pie desde C/ Rosa de los Vientos, frente al Mercado de Abastos (36.2793, -6.0883), con ruta peatonal de OpenStreetMap (Valhalla, consultado el 26-12-2026), a paso tranquilo: Los Bateles 0,8 km al acceso más cercano (9-10 min) / 1,1 km al centro (13 min); La Fontanilla 0,8 km al extremo sur (9-10 min) / 1,5 km al centro (18 min); Fuente del Gallo 2,5 km (30 min); Roche 9,9 km por el sendero de los acantilados (~2 h; 11 km / ~30 min en coche); Castilnovo 2,1 km (24 min); Cala del Puntalejo 3,3 km (40 min); Cala del Aceite 5,0 km (~62 min).
 - **CTA reforzado del Mercado de Abastos (ES/EN/DE)**: aplicado el copy propuesto en el OpenSpec: «Reserva y despierta a pasos del mercado» / «Book and wake up steps from the market» / «Buche und erwache Schritte vom Markt entfernt».
 - **`stash@{0}`**: integrado en la rama `chore/update-dependencies-skill`: skill `.agents/skills/update-dependencies/` (SKILL.md + script), referencia en `AGENTS.md` y `.opencode/opencode.json` con `plugin: []`. Validado con `bash -n` y los gates de la rama.
+- **`docs/research-conil.md` (2026-12-27)**: corregida la distancia andando al Faro de Roche en la sección 6 (~9,9 km / ~2 h desde el apartamento según OSM) y añadida en la sección 5 la tabla con los 7 posts publicados después de agosto de 2026 (con slugs ES/EN/DE verificados).
 
 ## Pendiente del dueño (no puede hacerlo un agente)
 
@@ -51,8 +52,8 @@ Ya no existen placeholders en `src/content/` (se eliminaron en `4039d23`), así 
 
 ## Por revisar (bajo riesgo, siguientes pasos)
 
-1. `docs/research-conil.md` sección 6 dice «Faro Roche a 25 min andando»; la ruta peatonal medida es ~9,9 km / ~2 h desde el apartamento (OSM). Corregir ese dato si se toca el documento.
-2. Sección 5 de `docs/research-conil.md`: ya refleja 15×3 posts; revisar si conviene anotar los posts publicados después de agosto (Navidad, enero, noviembre, etc.).
+1. ~~`docs/research-conil.md` sección 6 dice «Faro Roche a 25 min andando»~~ — **hecho (2026-12-27)** en `docs/fix-research-conil`.
+2. ~~Sección 5 de `docs/research-conil.md`: anotar los posts publicados después de agosto~~ — **hecho (2026-12-27)** en `docs/fix-research-conil`.
 3. GA4 y Search Console: revisar datos reales para elegir el siguiente contenido del calendario editorial.
 4. `scripts/` y `validate.sh` siguen en bash/python; no hay necesidad medida de reescribir runtime (sin ganancia demostrada).
 5. Revisar periódicamente `npm audit` en CI tras nuevas advisories (el override `css-select ^7` cubre `domutils@4.1.2`).
