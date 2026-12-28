@@ -1,6 +1,6 @@
 ---
-title: "Mercado de Abastos de Conil: Was ich joche Woche einkaufe (und wie ich es zubereite)"
-description: "Der Mercado de Abastos de Conil, erzählt von einem Nachbarn: Öffnungszeiten, was ich an jedem Stand kaufe, was saisonal gibt und zwei einfache Rezepte für die Wohnung."
+title: "Mercado de Abastos de Conil: Was ich jede Woche einkaufe (und wie ich es zubereite)"
+description: "Der Mercado de Abastos de Conil, erzählt von einem Nachbarn: Öffnungszeiten, was ich an jedem Stand kaufe, was es saisonal gibt und zwei einfache Rezepte für die Wohnung."
 pubDate: "2026-08-20"
 updatedDate: "2026-12-26"
 tags: ["gastronomie", "markt", "tipps"]
@@ -33,11 +33,11 @@ Nachbar-Tipp: **Bring einen Stoffbeutel und etwas Bargeld mit.** Viele Stände a
 
 Und etwas, das Außenstehende nicht wissen: **Bitte darum, dass sie ihn für dich bereiten.** Das tun sie kostenlos und spart dir eine halbe Kochzeit und komplizierten Müll.
 
-Und wenn du wissen willst, was du mit dem Thunfisch machen sollst: [ich zubereite ihn gerne](/de/blog/thunfisch-almadraba-conil/) — hier teile ich meine Rezepte.
+Und wenn du wissen willst, was du mit dem Thunfisch machen sollst: [ich bereite ihn gerne zu](/de/blog/thunfisch-almadraba-conil/) — hier teile ich meine Rezepte.
 
-**Obst und Gemüse.** Die Stände am Eingang haben jeden Tag etwas anderes. Mai und Juni: **Erdbeeren aus Huelva**, die so süß sind, dass sie kaum Zucker brauchen. August: **Melonen und Wassermelonen** die Kühlschrank-kalt serviert den perfekten Nachmittag sein können.
+**Obst und Gemüse.** Die Stände am Eingang haben jeden Tag etwas anderes. Mai und Juni: **Erdbeeren aus Huelva**, die so süß sind, dass sie kaum Zucker brauchen. August: **Melonen und Wassermelonen**, die kühlschrankkalt serviert den perfekten Nachmittag ergeben.
 
-**Käse und Wurst.** Zum Mitnehmen für Tapas: **Manchego**, **Salchichón** und wenn du Glück hasst, **Queso de Cabrales** — ein blue cheese aus Asturien der nicht jedermanns Sache ist aber die, die lieben, wiederkommen.
+**Käse und Wurst.** Zum Mitnehmen für Tapas: **Manchego**, **Salchichón** und, wenn du Glück hast, **Queso de Cabrales** — ein Blauschimmelkäse aus Asturien, der nicht jedermanns Sache ist, aber wer ihn liebt, kommt wieder.
 
 **Bäckerei.** Der Stand hinten links hat **Tortas de aceite** — dünne, knusprig, leicht süß. Perfekt mit Kaffee am Morgen.
 
@@ -50,7 +50,7 @@ Und wenn du wissen willst, was du mit dem Thunfisch machen sollst: [ich zubereit
 - Olivenöl
 - Salz
 
-Pfanne heiß, Öl, Knoblauch (nicht braun werden lassen!), Sardinen von jeder Seite 2 Minuten. Servier mit Zitrone und Brot. Fertig.
+Pfanne heiß, Öl, Knoblauch (nicht braun werden lassen!), Sardinen von jeder Seite 2 Minuten. Mit Zitrone und Brot servieren. Fertig.
 
 ### Rezept 2: Thunfisch-Tako mit Zitrone (5 Minuten)
 
