@@ -278,7 +278,9 @@ export const blog = {
   // Label used in the header nav and the footer link.
   navLabel: 'Blog',
   // Listing page (/blog/)
-  metaTitle: 'Blog — Brisa de Conil',
+  // Distinct from the Spanish listing title: three locales sharing one <title>
+  // leaves /blog/, /en/blog/ and /de/blog/ indistinguishable in the SERP.
+  metaTitle: 'Conil blog — Brisa de Conil',
   description:
     'Notes, tips and news about the apartment, Conil de la Frontera and the Costa de la Luz.',
   heading: 'Blog',
