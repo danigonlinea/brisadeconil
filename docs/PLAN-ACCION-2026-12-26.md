@@ -52,6 +52,13 @@ Ya no existen placeholders en `src/content/` (se eliminaron en `4039d23`), así 
 
 ## Por revisar (bajo riesgo, siguientes pasos)
 
+0. **Verificado el 2026-12-28 sobre `main` (`f0b582a`, Node 26.15.1), sin cambios pendientes:**
+   - `npm audit` → `found 0 vulnerabilities` (sigue vigente el punto 5 de esta lista).
+   - `npm run build` → `60 page(s) built`; `python3 scripts/audit-build-seo.py dist` → `pages audited: 60 / problems: none`.
+   - `npx astro check` → `0 errors, 0 warnings, 0 hints` (52 ficheros).
+   - Auditoría propia del build (script ad-hoc sobre `dist/`, no versionado): 0 `<img>` sin `alt`, 0 enlaces sin nombre accesible, 0 saltos de nivel de encabezado, 0 enlaces internos sin barra final, 0 descripciones duplicadas, `lang`/`canonical`/`hreflang` correctos en las 60 páginas.
+   - **Corregido** (rama `fix/seo-i18n-blog-index-titles`): las tres listas del blog compartían el mismo `<title>` («Blog — Brisa de Conil»); EN y DE ahora usan «Conil blog — Brisa de Conil» y «Conil-Blog — Brisa de Conil». Y en `blog-de/markt-von-conil.md`: erratas de alemán en el título («joche Woche» → «jede Woche»), en la descripción y en cuatro frases del cuerpo.
+   - **A revisar por el dueño, sin tocar:** `public/llms.txt` y el `geo` del JSON-LD (`BaseLayout.astro`) usan 36.2778, -6.0897, mientras que el plan fija el apartamento en 36.2793, -6.0883 (OSM, 26-12-2026). Son ~209 m de diferencia: decidir cuál es la coordenada del portal antes de cambiar un dato de negocio que alimenta Maps.
 1. ~~`docs/research-conil.md` sección 6 dice «Faro Roche a 25 min andando»~~ — **hecho (2026-12-27)** en `docs/fix-research-conil`.
 2. ~~Sección 5 de `docs/research-conil.md`: anotar los posts publicados después de agosto~~ — **hecho (2026-12-27)** en `docs/fix-research-conil`.
 3. GA4 y Search Console: revisar datos reales para elegir el siguiente contenido del calendario editorial.
