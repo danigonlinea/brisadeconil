@@ -23,7 +23,7 @@
     "globals": "^17.15.1",
     "sharp": "^0.35.6",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.77.0"
+    "typescript-eslint": "^8.79.0"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.11",
