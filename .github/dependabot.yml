@@ -3,7 +3,9 @@
 # GitHub validates it on the next push (malformed config surfaces as an
 # error under Insights → Dependency graph).
 # Update PRs run through .github/workflows/checks.yml automatically
-# (astro check + build + npm audit).
+# (astro check + build + npm audit). Patch and minor PRs are auto-merged by
+# .github/workflows/dependabot-auto-merge.yml once "Checks" passes; major
+# bumps stay manual.
 version: 2
 updates:
   - package-ecosystem: "npm"
