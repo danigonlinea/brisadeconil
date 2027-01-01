@@ -12,6 +12,12 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly" # monthly over weekly: small dep surface on a static landing page; less PR noise, security updates unaffected
+    ignore:
+      # @astrojs/check@0.9.12 declares peer typescript "^5.0.0 || ^6.0.0", so a
+      # typescript 7 bump fails npm ci with ERESOLVE. Remove this ignore once
+      # @astrojs/check supports typescript 7.
+      - dependency-name: "typescript"
+        versions: [">=7.0.0"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
